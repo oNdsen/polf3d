@@ -155,7 +155,9 @@ casting, map format, HUD, menus, music, network protocol, even the GIF at the to
 | `F1` (network games) | the player list – on the host with kick and ban |
 
 **Game pad (XInput):** left stick move and strafe, right stick turn, `RT` fire, `LT` run, `A` use, `B` sneak,
-`LB`/`RB` previous/next weapon, `X` `-Confirm`, `Y` minimap, `Back` automap, `Start` pause. D-pad and `A` work in the menus.
+`LB`/`RB` previous/next weapon, `X` `-Confirm`, `Y` minimap, `Back` automap, `Start` pause. The D-pad has the other powers: up `-WhatIf`,
+left `-Verbose`, right `-Force`, down Undo; a click on the left stick is the flashlight, on the right stick the mine.
+D-pad and `A` work in the menus. How fast the pad turns and its dead zone are in the options.
 
 The status bar shows floor, score, lives, health, ammunition for the weapon in hand, the weapons you own and your
 keys – and **the admin on call**: he collects a new layer of damage every 20 health, winces at every hit and then

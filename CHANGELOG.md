@@ -2,6 +2,27 @@
 
 Fixes and balance raise the last number, new features and floors the middle one.
 
+## 1.4.1 - 2026-12-29
+
+The game fetches this one itself: `[U]` on the title screen. Or download `polf3d.zip` below, unpack it and start
+`Play.cmd` (Windows, PowerShell 7.2 or newer – nothing else).
+
+Fixed:
+
+* **The buttons of a game pad work.** Only the sticks and the triggers did: `A` did not use, `B` did not sneak, `X`
+  did not `-Confirm`, `LB` and `RB` did not change the weapon, `Back` showed no automap, `Start` did not pause, and
+  the menus could not be worked with the pad.
+* A help text on the options screen ran off the right edge.
+
+Changed:
+
+* **A game pad needs no keyboard any more.** The D-pad has the other powers - up `-WhatIf`, left `-Verbose`, right
+  `-Force`, down Undo - a click on the left stick switches the flashlight, and a click on the right stick puts down or
+  sets off a mine.
+* Two new sliders in the options: how fast the right stick turns the view, and the dead zone of both sticks - more of
+  it if the view drifts.
+* Pictures rendered without a window no longer show the crossed-out speaker.
+
 ## 1.4.0 - 2026-10-29
 
 The game fetches this one itself: `[U]` on the title screen. Or download `polf3d.zip` below, unpack it and start
